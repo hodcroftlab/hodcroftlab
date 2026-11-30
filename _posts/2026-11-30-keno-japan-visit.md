@@ -29,7 +29,7 @@ Luckily, the organization was pretty uncomplicated. A few notes in case you're p
 - **Visa.** As a German citizen, I didn't need one: short stays of up to 90 days are visa-free. (The rules depend on your nationality, of course.)
 - **Accommodation.** For a short stay like mine, share houses are a great option. You get your own (usually furnished) bedroom and share the kitchen, bathroom and living room with other residents. Contracts are flexible, and the rent usually covers utilities and internet. I was told that renting a regular apartment in Japan can be tricky as a foreigner (and isn't really designed for three-month stays), so the share house was a great alternative. I found mine through [Oak House](https://www.oakhouse.jp/eng/) in Nakameguro, a residential neighborhood known for its boutiques, cafés and the cherry blossoms along the Meguro River in spring. The rooms were tiny (the fridge below my bunk bed was a real highlight), but I couldn't have been happier with the location.
 - **Paperwork.** The university needed a few original documents sent to Japan by post, because digital copies weren't accepted (it turns out Japanese and German bureaucracy share a common reluctance to go digital). Apart from that, everything was straightforward.
-- **Phone.** Unfortunately, my phone didn't support eSIM, so I bought a physical SIM card at a local electronics store instead. This ended up being a very good deal for my (limited) needs though.
+- **Phone.** Unfortunately, my phone didn't support eSIM, so I bought a physical SIM card at a local electronics store instead. This ended up being a very good deal for my (limited) data needs though.
 
 ## First Impressions
  
@@ -37,11 +37,11 @@ After a long flight via Amsterdam, I landed at Narita airport, picked up a Welco
 
 From there, it was a short walk to my new home, where the house manager handed me my keys. Adding to my sense of being slightly overwhelmed, my first trip to buy groceries and a few things for my room took me to the local Don Quijote, a discount store packed with just about everything you could imagine, all lit in bright colors and accompanied by an annoyingly catchy [jingle](https://www.youtube.com/shorts/auoTBKSiwYk) playing on an endless loop. Luckily, I had great housemates who showed me around in the first few days (supermarkets, public transport, restaurants, etc.), which helped to quickly feel comfortable in my new neighborhood. 
 
-A few things more things that struck me on my first days:
+A few things that struck me on my first days:
 - **Heat and humidity**. Early summer is rainy season in most of Japan, so prepare to get soaked from both above and within! As someone who loves running and being outdoors, this took me some getting used to. Vending machines offering cold drinks at every corner help though!
 - **Daylight**. Japan's time zone is set in a way that the sun rises very early in summer (around 4:30-5:00 AM) and it's dark by 7 PM. I usually dislike early sunsets, but I came to enjoy walking through Tokyo on warm evenings after dark (and it's probably preferable to boiling in the sun anyway).
 
-My first day at the lab was a very warm welcome! I got my own pair of office/lab slippers (unfortunately my feet are too large for the usual Japanese sizes, but hey, that's a luxury problem), was introduced to everyone in the group, and shown to my new PC, where I then learned to adjust to the Japanese keyboard layout (which I actually quite liked once I got used to it).
+My first day at the lab was a very warm welcome! I got my own pair of office/lab slippers (unfortunately my feet are too large for the usual Japanese sizes, but I'd call that a luxury problem), was introduced to everyone in the group, and shown to my new PC, where I then learned to adjust to the Japanese keyboard layout (which I actually quite liked once I got used to it).
 
 ## The Research
 
@@ -49,7 +49,7 @@ The [Systems Virology lab](https://www.ims.u-tokyo.ac.jp/SystemsVirology/eng-ind
 
 My project was supervised by Dr. Spyros Lytras, then a postdoc in the group and now a PI himself at the Institut Pasteur in Paris. I won't say too much about the specific project yet, as we're still working on the publication. Broadly, the project looks at the antigenic evolution of the NL63 seasonal coronavirus, using both publicly available sequence data and new sequences collected by collaborators in Japan. Working on a different virus for a change was a great experience. My own MSc and PhD work is on polioviruses and related type C enteroviruses, so moving to a virus with a much larger genome, different evolutionary rates and recombination behaviour made me rethink many assumptions I hadn't questioned before.
 
-On the methods side, I learned a lot from Spyros. I was already familiar with recombination analysis and phylogenetic workflows, but the project gave me hands-on experience with phylodynamics in BEAST X and an introduction to protein structure prediction with AlphaFold and ESMFold. Both are a great addition to the toolkit we use in the EVE lab and fit nicely with the rest of my PhD research, so the stay was excellent preparation for the years ahead (and hopefully beyond).
+On the methods side, I learned a lot from Spyros. I was already familiar with recombination analysis and phylogenetic workflows, but the project gave me hands-on experience with phylodynamics in BEAST X and an introduction to protein structure prediction with AlphaFold and ESMFold. Both are a great addition to the toolkit we use in the EVE lab and fit nicely with the rest of my PhD research, so the stay was an excellent preparation for the years ahead.
 
 Everyone in the lab was very friendly and welcoming, and I was included in lab meetings, journal clubs and seminars from the start, which gave me a good sense of how the group approaches and discusses science. We also often stayed on for dinner or drinks after work, with the occasional *izakaya* or karaoke evening thrown in, which are definitely among my fondest memories of the stay.
 
@@ -73,17 +73,17 @@ For my one week of holiday, I took the Shinkansen for a classic route south:
 - **Osaka, Kyoto and Nara** to finish off the trip.
 
 ![cycling](/assets/images/blog/keno-japan-visit/cycling-islands.jpeg)
-*[Enjoying the view along the Shimanami Kaido]*
+*Enjoying the view along the Shimanami Kaido*
 
 ![deer](/assets/images/blog/keno-japan-visit/deer-nara.jpeg)
-*[Making new furry friends in the Nara Park]*
+*Making new furry friends in the Nara Park*
 
 ### Food!
 
-I'm normally vegetarian, but in Japan I found that hard to stick to, and I made a few exceptions so I wouldn't miss out on some of the amazing Japanese food. I became a big fan of Japanese curry, and my local ramen shop was probably my favorite place to eat. I'd like to think they eventually recognized the tall German guy who always ordered the spicy veggie miso ramen as a regular, but with my lack of Japanese, I never got to find out.
+I'm normally vegetarian, but in Japan I found that hard to stick to, and I made occasional exceptions so I wouldn't miss out on trying some of the amazing Japanese food. Of course, I ate my way through plenty of delicious food (sushi, ramen, okonomiyaki, tempura and maaany more) and became a particularly big fan of Japanese curry. Still, my local ramen shop was probably my favorite place to eat, combining great taste, convenience and incredible prices. I'd like to think they eventually recognized the tall German guy who kept coming back for the spicy veggie miso ramen as a regular, but with my limited Japanese, I never got to find out.
 
 ![sushi](/assets/images/blog/keno-japan-visit/sushi.jpeg)
-*[Sushi!]*
+*Sushi!*
 
 ### The little things
  
@@ -91,9 +91,12 @@ Looking back, the everyday small things were probably the best part of the whole
  
 - Running with the [Nakameguro Running Club](https://www.meetup.com/nakameguro-running-club/), where I made a bunch of good friends.
 - Being amazed by how flawlessly the public transport in Japan works (looking at you, Deutsche Bahn).
-- Going to a *sentō* (a public bathhouse) after work with a fellow PhD student from the lab.
+- Going to a *sentō* (a public bathhouse) after work with Shigeru, a fellow PhD student from the lab.
 - Trying out restaurants in the neighborhood with my housemates.
 - Working my way through every dessert at my local convenience stores.
+
+![sento](/assets/images/blog/keno-japan-visit/sento-shigeru.jpeg)
+*Visiting a sentō with Shigeru*
 
 ## Looking Back
 
@@ -109,7 +112,7 @@ I tend to be a nostalgic person, and a year later I'm probably mostly rememberin
 
 I hope to come back, perhaps as a reward to myself once I've finished the PhD!
 
-Finally, a big thank you to Prof. Kei Sato and Prof. Jumpei Ito for hosting me, and a huge thanks to Dr. Spyros Lytras for supervising me and making it all happen. Thanks also to Emma for supporting me throughout and for making this experience possible. It was incredibly valuable, both professionally and personally!
+Finally, a big thank you to Prof. Kei Sato and Prof. Jumpei Ito for hosting me, to everyone in the lab for making my time there so enjoyable, and a huge thanks to Dr. Spyros Lytras for supervising me and making it all happen. Thanks also to Emma for supporting me throughout and for making this experience possible. It was incredibly valuable, both professionally and personally!
 
 ![izakaya](/assets/images/blog/keno-japan-visit/group-izakaya.jpeg)
-*[Group outing to an izakaya]*
+*Group outing to an izakaya*
